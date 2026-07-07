@@ -1,0 +1,8 @@
+{
+  "name": "港股 IPO 智能分析",
+  "description": "提供最新港股 IPO 數據、融資認購計算器、以及基於 Gemini 的 AI 招股書深度分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
